@@ -74,3 +74,8 @@ lib/
 supabase/
   schema.sql   complete database + security setup
 ```
+
+
+## License
+
+Proprietary, source-available. The code is public so it can be read and evaluated, but it is not open source: you may not resell, redistribute or commercially use this template or any derivative of it without a paid license from the author. See [LICENSE](LICENSE). Paid license enquiries: nilebracket0@gmail.com
